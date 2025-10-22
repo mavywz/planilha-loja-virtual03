@@ -1,0 +1,262 @@
+/*========================================================================================
+  VARIÁVEIS DE COR E ESTILOS GLOBAIS (FUNDO ESCURO E TIPOGRAFIA)
+========================================================================================*/
+
+:root {
+    --cor-principal: #000000;       /* Preto Sólido */
+    --cor-secundaria: #b30000;    /* Vermelho Vivo para destaque */
+    --cor-fundo-card: #FFFFFF;    /* Branco Puro para os cards de conteúdo */
+    --cor-texto-claro: #f0f0f0;    /* Branco Suave para o texto */
+    --cor-texto-escuro: #333333;   /* Cinza Escuro para texto no fundo branco */
+    --cor-borda-suave: #dddddd;   /* Cinza Claro para bordas */
+}
+
+body {
+    background-color: var(--cor-principal);
+    color: var(--cor-texto-claro);
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: var(--cor-secundaria);
+    text-align: center;
+    border-bottom: 2px solid var(--cor-secundaria);
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+/*========================================================================================
+  ESTILOS DO MENU DE ABAS (NAVEGAÇÃO)
+========================================================================================*/
+
+header {
+    width: 100%;
+    background-color: #1a1a1a;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    padding: 0 5%; 
+}
+
+.menu-abas {
+    display: flex;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-top: 10px;
+}
+
+.menu-abas a {
+    text-decoration: none;
+    color: var(--cor-texto-claro);
+    background-color: transparent;
+    padding: 12px 20px;
+    margin-right: 5px;
+    border: 1px solid transparent;
+    border-bottom: none;
+    border-radius: 8px 8px 0 0;
+    transition: background-color 0.3s, color 0.3s;
+    font-weight: 600;
+}
+
+.menu-abas a:hover {
+    background-color: #2c2c2c;
+    color: #FFF;
+}
+
+/* Estilo para a aba ATIVA (fundo branco com destaque vermelho) */
+.menu-abas a.active {
+    background-color: var(--cor-fundo-card); 
+    color: var(--cor-principal); 
+    font-weight: bold;
+    border-top: 3px solid var(--cor-secundaria); 
+    margin-top: -3px;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/*========================================================================================
+  ESTILOS DOS CARDS E FORMULÁRIO (BRANCO)
+========================================================================================*/
+
+.card-container {
+    background-color: var(--cor-fundo-card);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5); 
+    margin-bottom: 30px;
+    color: var(--cor-texto-escuro); 
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: var(--cor-texto-escuro);
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select {
+    width: calc(100% - 22px); 
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid var(--cor-borda-suave);
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box; 
+}
+
+/*========================================================================================
+  ESTILOS DE BOTÕES GERAIS
+========================================================================================*/
+
+button {
+    background-color: var(--cor-secundaria);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-top: 20px;
+    transition: background-color 0.3s, transform 0.1s;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    background-color: #e60000; 
+    transform: translateY(-2px); 
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/*========================================================================================
+  ESTILOS DAS TABELAS
+========================================================================================*/
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+table th {
+    background-color: #444; 
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+table td {
+    border-top: 1px solid var(--cor-borda-suave);
+    padding: 12px;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+table tbody tr:hover {
+    background-color: #ffeeee;
+}
+
+/* Célula de Ações */
+.acoes {
+    text-align: center;
+    white-space: nowrap; 
+}
+
+/* Botões de Ação Específicos (Tabelas) */
+.botao-excluir {
+    background-color: #6c757d; 
+    padding: 6px 10px;
+    font-size: 14px;
+    box-shadow: none;
+    margin-left: 5px;
+    margin-top: 5px; 
+}
+
+.botao-excluir:hover {
+    background-color: #5a6268;
+    transform: none;
+}
+
+.botao-editar {
+    background-color: #007bff; 
+    padding: 6px 10px;
+    font-size: 14px;
+    margin-right: 5px;
+    box-shadow: none;
+    margin-top: 5px;
+}
+
+.botao-editar:hover {
+    background-color: #0056b3;
+    transform: none;
+}
+
+/* Estilos para linhas da tabela de transações */
+.linha-receita { background-color: #e6ffe6; } 
+.linha-despesa { background-color: #ffe6e6; } 
+.linha-investimento { background-color: #e6f7ff; }
+
+
+
+/*========================================================================================
+  ESTILOS DO MENU DE ABAS (NAVEGAÇÃO)
+========================================================================================*/
+
+header {
+    width: 100%;
+    background-color: #1a1a1a;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    padding: 0 5%; 
+}
+
+.menu-abas {
+    display: flex;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-top: 10px;
+}
+
+.menu-abas a {
+    text-decoration: none;
+    color: var(--cor-texto-claro);
+    background-color: transparent;
+    padding: 12px 20px;
+    margin-right: 5px;
+    border: 1px solid transparent;
+    border-bottom: none;
+    border-radius: 8px 8px 0 0;
+    transition: background-color 0.3s, color 0.3s;
+    font-weight: 600;
+}
+
+.menu-abas a:hover {
+    background-color: #2c2c2c;
+    color: #FFF;
+}
+
+/* Estilo para a aba ATIVA (fundo branco com destaque vermelho) */
+.menu-abas a.active {
+    background-color: var(--cor-fundo-card); 
+    color: var(--cor-principal); 
+    font-weight: bold;
+    border-top: 3px solid var(--cor-secundaria); 
+    margin-top: -3px;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.3);
+}

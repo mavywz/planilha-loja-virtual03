@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Produtos e Preços</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    
+    <header>
+        <nav class="menu-abas">
+            <a href="index.html">Registro de Vendas</a>
+            <a href="produtos.html" class="active">Produtos e Preços</a>
+            <a href="financeiro.html">Transações e Resumo</a>
+            <a href="investidor.html">Dados do Investidor</a>
+            <a href="gestao.html">Gestão de Colaboradores</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Cadastro de Produtos</h1>
+
+        <div class="card-container">
+            <h2>Registrar/Editar Produto</h2>
+            <form id="form-produto">
+                <input type="hidden" id="produto-id">
+                
+                <label for="nome-produto">Nome do Produto:</label>
+                <input type="text" id="nome-produto" required>
+                
+                <label for="custo-produto">Custo Unitário (Quanto eu pago - R$):</label>
+                <input type="number" id="custo-produto" step="0.01" min="0" required>
+                
+                <label for="preco-produto">Preço de Venda (Quanto eu vou vender - R$):</label>
+                <input type="number" id="preco-produto" step="0.01" min="0" required>
+                
+                <button type="submit" id="botao-salvar">Cadastrar Produto</button>
+            </form>
+        </div>
+
+        <div class="card-container">
+            <h2>Tabela de Produtos</h2>
+            <table id="tabela-produtos">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Produto</th>
+                        <th>Custo (Pago)</th>
+                        <th>Preço (Vendo)</th>
+                        <th>Lucro Unit.</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </div>
+    </main>
+    
+    <script src="produtos.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dados do Investidor</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    
+    <header>
+        <nav class="menu-abas">
+            <a href="index.html">Registro de Vendas</a>
+            <a href="produtos.html">Produtos e Preços</a>
+            <a href="financeiro.html">Transações e Resumo</a>
+            <a href="investidor.html" class="active">Dados do Investidor</a>
+            <a href="gestao.html">Gestão de Colaboradores</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Dados Cadastrais do Investidor</h1>
+
+        <div class="card-container">
+            <h2>Configurações do Investidor</h2>
+            <form id="form-investidor-info">
+                
+                <label for="nome-investidor">Nome do Investidor:</label>
+                <input type="text" id="nome-investidor" required>
+                
+                <label for="id-investidor">ID/Referência:</label>
+                <input type="text" id="id-investidor" required>
+                
+                <label for="pct-lucro">Porcentagem de Lucro Repassada (0 a 100%):</label>
+                <input type="number" id="pct-lucro" step="0.01" min="0" max="100" required>
+                
+                <label for="pix-investidor">Chave PIX:</label>
+                <input type="text" id="pix-investidor">
+                
+                <button type="submit">Salvar Dados Cadastrais</button>
+            </form>
+        </div>
+        
+        <div class="card-container">
+            <h2>Dados Salvos</h2>
+            <div id="display-investidor-info">
+                </div>
+        </div>
+    </main>
+    
+    <script src="investidor.js"></script>
+</body>
+</html>

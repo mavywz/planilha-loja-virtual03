@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Vendas</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    
+    <header>
+        <nav class="menu-abas">
+            <a href="index.html" class="active">Registro de Vendas</a>
+            <a href="produtos.html">Produtos e Preços</a>
+            <a href="financeiro.html">Transações e Resumo</a>
+            <a href="investidor.html">Dados do Investidor</a>
+            <a href="gestao.html">Gestão de Colaboradores</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Registro de Vendas</h1>
+
+        <div class="card-container">
+            <h2>Registrar Nova Venda</h2>
+            <form id="form-venda">
+                <input type="hidden" id="venda-id">
+
+                <label for="data-venda">Data da Venda:</label>
+                <input type="date" id="data-venda" required>
+
+                <label for="nome-vendedor">Nome do Vendedor:</label>
+                <input type="text" id="nome-vendedor" required>
+                
+                <label for="produto-vendido">Produto:</label>
+                <select id="produto-vendido" required>
+                    <option value="">Carregando produtos...</option>
+                </select>
+                
+                <label for="quantidade-vendida">Quantidade:</label>
+                <input type="number" id="quantidade-vendida" min="1" required>
+                
+                <button type="submit" id="botao-registrar-venda">Registrar Venda</button>
+            </form>
+        </div>
+
+        <div class="card-container">
+            <h2>Histórico de Vendas</h2>
+            <table id="tabela-vendas">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Data</th>
+                        <th>Vendedor</th>
+                        <th>Produto</th>
+                        <th>Quantidade</th>
+                        <th>Preço Unit.</th>
+                        <th>Total (R$)</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </div>
+    </main>
+    
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transações e Resumo Financeiro</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    
+    <header>
+        <nav class="menu-abas">
+            <a href="index.html">Registro de Vendas</a>
+            <a href="produtos.html">Produtos e Preços</a>
+            <a href="financeiro.html" class="active">Transações e Resumo</a>
+            <a href="investidor.html">Dados do Investidor</a>
+            <a href="gestao.html">Gestão de Colaboradores</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Transações e Fluxo de Caixa</h1>
+
+        <div class="card-container">
+            <h2>Nova Transação (Receita/Despesa/Investimento)</h2>
+            <form id="form-transacao">
+                
+                <label for="data-transacao">Data:</label>
+                <input type="date" id="data-transacao" required>
+                
+                <label for="tipo-transacao">Tipo:</label>
+                <select id="tipo-transacao" required>
+                    <option value="">Selecione o Tipo</option>
+                    <option value="receita">Receita (Lucro/Entrada)</option>
+                    <option value="despesa">Despesa (Perda/Saída)</option>
+                    <option value="investimento">Investimento</option>
+                </select>
+                
+                <label for="descricao-transacao">Descrição:</label>
+                <input type="text" id="descricao-transacao" required>
+                
+                <label for="valor-transacao">Valor (R$):</label>
+                <input type="number" id="valor-transacao" step="0.01" min="0" required>
+                
+                <button type="submit">Adicionar Transação</button>
+            </form>
+        </div>
+
+        <div class="card-container">
+            <h2>Resumo Financeiro</h2>
+            <p>Receita Total: <strong id="resumo-receita">R$ 0,00</strong></p>
+            <p>Despesa Total: <strong id="resumo-despesa">R$ 0,00</strong></p>
+            <p>Investimento (Capital): <strong id="resumo-investimento">R$ 0,00</strong></p>
+            <hr>
+            <h3>Resultado Líquido (Receita - Despesa): <span id="resumo-resultado">R$ 0,00</span></h3>
+        </div>
+
+        <div class="card-container">
+            <h2>Histórico de Transações</h2>
+            <table id="tabela-financeiro">
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>Descrição</th>
+                        <th>Tipo</th>
+                        <th>Valor</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </div>
+    </main>
+    
+    <script src="financeiro.js"></script>
+</body>
+</html>
